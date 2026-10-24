@@ -57,7 +57,9 @@ Funds whose next results are filed after 2026-11-20 (ASIF ~12-28; OCIC/OTIC's su
 
 ## Amendments
 
-(none after freezing)
+(none to the committed tests after freezing)
+
+- 2026-10-24 19:55 KST (implementation, not an amendment): `code/prereg_q4_test.py` implements §3 P1–P3 literally and runs twice daily after the monitor (launchd `com.jihwanw.q4monitor`, `code/daily_q4_check.sh`), writing `results/prereg_q4_results.json` and `paper/reviews/PREREG_Q4_STATUS.md` and posting a desktop notification when a next result arrives or the 2026-11-20 deadline passes. It recomputes the §1 baseline from `results/offer_master_v3.json` and stops if the recomputed groups differ from the frozen table (they do not). Conditioning events (§4) are recorded by hand in `replication/preregistration/Q4_CONDITIONING_FLAGS.json`. At the time of writing the monitor log held zero next-cycle filings. The Q3 launchd job was retired the same day (its cycle complete).
 
 ## Pre-freeze updates (draft still open)
 
