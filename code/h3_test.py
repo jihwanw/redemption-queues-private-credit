@@ -5,6 +5,22 @@ Pre-specified H3 test (committed in draft §3.3 on 2026-07-28, BEFORE Q3 data):
 Run: python3 code/h3_test.py [--partial]
   --partial : run on available observations for CODE VALIDATION ONLY (not reportable).
 Output: results/h3_test_results.json (full cycle) / *_PARTIAL.json (validation)
+
+PROVENANCE NOTE (added after the data verification of 16 October 2026). This file is kept
+exactly as pre-specified on 28 July 2026 and is NOT used for any estimate in the current
+manuscript. Its hard-coded Q2 dictionary contains a misclassification: the BCRED entry
+combines the tendered count of the offer that expired on 2 March 2026 (133,689,552 shares,
+accepted in full after the board enlarged the offer from 5% to 7% of shares; SC TO-I/A of
+1 May 2026) with the proration flag of the NEXT offer (requests of about 10% of shares
+against a 5% cap, announced in the SC TO-I/A of 4 June 2026; final count 191,782,834
+tendered / 93,100,272 accepted, 2.06x, SC TO-I/A of 4 August 2026). Under the rule stated
+in the pre-specification, BCRED's "Q2" offer was filled and BCRED belongs in the comparison
+group (prorated = 0). Reclassifying BCRED alone moves the six-fund permutation contrast from
+0.23 log points (one-sided p = 0.27) to 0.02 (p = 0.40). The "Q2"/"Q3" labels are
+results-filing quarters, a convention the rebuilt panel replaced with scheduled-expiry
+dating. The estimates reported in the manuscript come from m2_analysis_v3.py reading
+results/offer_master_v3.json; the correction is item 1 of
+evidence/DATA_VERIFICATION_2026-10-16.md.
 """
 import sys, json
 from pathlib import Path

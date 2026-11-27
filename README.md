@@ -1,6 +1,8 @@
 # Redemption Queues behind Quarterly Gates: Requests, Rationing, and Balance-Sheet Adjustment in Semi-Liquid Private Credit Funds, 2023–2026
 
-Replication code and results for the manuscript of the same title (single author; submitted to the *Journal of Financial Stability*, October 2026).
+Replication code and results for the manuscript of the same title (single author).
+
+**Superseded working paper.** An earlier version of this work, "Do Redemption Gates Discipline or Destabilize? Evidence from the 2026 Run on Semi-Liquid Private Credit Funds" (working paper, August 2026; posted on SSRN), is superseded by the manuscript this repository accompanies. The August version tabulated Blackstone Private Credit Fund's March 2026 tender offer as rationed; the offer was in fact accepted in full after the board enlarged it from 5% to 7% of shares (SC TO-I/A of 1 May 2026), and the proration it recorded belongs to the following offer (SC TO-I/A of 4 June and 4 August 2026). The correction, found in the data census of 16 October 2026 and documented in `evidence/DATA_VERIFICATION_2026-10-16.md` (item 1) and in the header of `code/h3_test.py`, removes the "significant after-rationing contrast" that the August version reported; the corrected comparison is in the current manuscript. Readers of the August version should rely on the current manuscript and on the results files in this repository.
 
 **Version DOI:** https://doi.org/10.5281/zenodo.23600761 · **Concept DOI:** https://doi.org/10.5281/zenodo.23584408
 
