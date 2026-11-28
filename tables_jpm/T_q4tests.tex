@@ -1,0 +1,16 @@
+\documentclass[12pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{booktabs,array}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{document}\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.0cm}>{\raggedright\arraybackslash}p{8.2cm}l}\toprule
+Committed prediction & Result & Verdict \\ \midrule
+P1(a): $g<0$ at every stock-dominated fund & 3 of 3 reporting (OCIC, OTIC, GCRED); ASIF pending & met (one fund pending) \\
+P1(b): mean $g$, stock minus flow, negative & $+0.070$; exact one-sided permutation $p=0.950$ (20 assignments, minimum 0.050) & not supported \\
+P2: floor on requests not carried $\le 2\times$ 2025 mean (stock-dominated) & two of 3 (OCIC, OTIC); flow-dominated floors fell at all three (no sign predicted) & partly met \\
+P3: $\Delta\ln T_i=a+b\,\mathrm{StockShare}_i+c\ln\omega_i$, $b<0$ & $b=+0.135$ (HC1 s.e.\ 0.144, two-sided $p=0.35$ on the normal reference; exact one-sided permutation $p=0.89$), $n=9$, $R^2=0.28$ & not supported \\
+P3: $c\approx 0$ once StockShare is controlled & $c=+0.010$ (HC1 s.e.\ 0.067, $p=0.87$) & consistent \\
+Falsification clause: stock-dominated requests rise & no reporting stock-dominated fund's requests rose & not triggered \\
+\bottomrule\end{tabular}
+\end{document}

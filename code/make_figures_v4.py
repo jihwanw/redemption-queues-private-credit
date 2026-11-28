@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import pandas as pd, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
+plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42})   # TrueType (Type 42) instead of Type 3 glyphs: publisher font-embedding requirement (2026-11-28)
 BASE = Path(__file__).resolve().parent.parent; R = BASE / "results"; FIG = BASE / "paper" / "figures"; FIG.mkdir(exist_ok=True)
 M = json.load(open(R / "offer_master_v3.json"))["offers"]
 rows = []
@@ -20,7 +21,7 @@ for i, (f, g) in enumerate(df.sort_values("t").groupby("fund")):
     ax.plot(g.t, g.rate, "-", color=cmap(i), lw=1.3, alpha=0.9, label=NAMES[f])
     ax.plot(g[~g.rationed].t, g[~g.rationed].rate, "o", color=cmap(i), ms=3.5)
     ax.plot(g[g.rationed].t, g[g.rationed].rate, "s", color=cmap(i), ms=6, mfc="white", mew=1.6)
-ax.axhline(5, color="grey", ls="--", lw=0.9); ax.text(pd.Timestamp("2023-11-15"), 5.4, "5% cap", fontsize=8, color="grey")
+ax.axhline(5, color="grey", ls="--", lw=0.9); ax.text(pd.Timestamp("2023-11-15"), 5.4, "5% reference line", fontsize=8, color="grey")   # several offers' caps differ (enlargements; Blue Owl dollar caps): a reference, not every offer's cap (review r02 D5)
 ax.axvline(pd.Timestamp("2026-03-24"), color="firebrick", ls=":", lw=1.2); ax.text(pd.Timestamp("2026-03-29"), 36, "first public\nproration\n(24 Mar 2026)", fontsize=8, color="firebrick")
 ax.set_ylabel("Gross requests (% of shares, offer's own denominator)"); ax.set_xlabel("Cycle (quarter of scheduled expiry)"); ax.set_ylim(0, 44)
 ax.legend(frameon=False, fontsize=7.5, ncol=2, loc="upper left"); ax.spines[["top", "right"]].set_visible(False)

@@ -59,18 +59,28 @@ def baseline(offers):
     return out
 
 
-def next_results(log, funds):
-    """Per fund, the first new filing (by filing date) that states both tendered and accepted shares; every other new filing is listed."""
+def next_results(log, funds, base):
+    """Per fund, the first new filing (by filing date) that states both tendered and accepted shares AND reports an offer that expired after the
+    fund's baseline offer; every other new filing is listed with the reason it is not used.
+    2026-11-27 implementation fix (after the first JPM cross-review; P1–P3 unchanged): a filing whose stated expiry is not after the baseline
+    offer's scheduled expiry is a corrected final of the baseline offer, not the next result (ASIF SC TO-I/A 2026-11-17, Amendment No. 3,
+    "to correct certain information contained in Amendment No. 2 … in connection with a third-party administrative error", offer expired
+    2026-09-18). A filing with no parsable expiry is admitted only if it does not say it corrects an earlier amendment."""
     nxt, other = {}, []
     for e in sorted(log.get("new_filings", []), key=lambda e: (e["date"], e["accession"])):
         f = e["fund"]
         if f not in funds: continue
-        if e.get("tendered") and e.get("accepted") and f not in nxt:
+        exp = e.get("stated_expiry"); base_exp = base[f]["latest_scheduled_expiry"]
+        is_next_offer = (exp > base_exp) if exp else (not e.get("corrects_earlier_amendment"))
+        if e.get("tendered") and e.get("accepted") and f not in nxt and is_next_offer:
             nxt[f] = {"date": e["date"], "accession": e["accession"], "T_next": float(e["tendered"]), "A_next": float(e["accepted"]),
-                      "prorated_lang": bool(e.get("prorated_lang")), "by_deadline": e["date"] <= DEADLINE}
+                      "stated_expiry": exp, "prorated_lang": bool(e.get("prorated_lang")), "by_deadline": e["date"] <= DEADLINE}
         else:
+            note = ("no accepted count yet (preliminary?)" if not e.get("accepted")
+                    else f"corrected final of the baseline offer (stated expiry {exp} not after baseline expiry {base_exp})" if not is_next_offer
+                    else "later filing of a fund that already reported")
             other.append({"fund": f, "date": e["date"], "accession": e["accession"], "tendered": e.get("tendered"), "accepted": e.get("accepted"),
-                          "note": "no accepted count yet (preliminary?)" if not e.get("accepted") else "later filing of a fund that already reported"})
+                          "stated_expiry": exp, "note": note})
     return nxt, other
 
 
@@ -106,7 +116,7 @@ def run(log_path, out_path, status_path, flags_path):
     mismatch = {f: (v["group_recomputed"], v["group_frozen"]) for f, v in base.items() if v["group_recomputed"] != v["group_frozen"]}
     if mismatch: sys.exit(f"frozen groups disagree with the offer master: {mismatch} — stop; do not change GROUPS without a dated amendment")
     log = json.loads(log_path.read_text()) if log_path.exists() else {"checks": [], "new_filings": []}
-    nxt, other = next_results(log, set(base))
+    nxt, other = next_results(log, set(base), base)
     flags = json.loads(flags_path.read_text()) if flags_path.exists() else {}
     today = str(date.today()); deadline_passed = today > DEADLINE
 

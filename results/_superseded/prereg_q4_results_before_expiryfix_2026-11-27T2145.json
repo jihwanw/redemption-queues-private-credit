@@ -1,0 +1,523 @@
+{
+ "run_at": "2026-11-27T19:02:11",
+ "spec": "replication/preregistration/PREREG_Q4_2026.md (frozen 2026-10-22)",
+ "baseline_cutoff": "2026-10-09",
+ "deadline": "2026-11-20",
+ "deadline_passed": true,
+ "groups": {
+  "OCIC": "stock",
+  "OTIC": "stock",
+  "ASIF": "stock",
+  "GCRED": "stock",
+  "BCRED": "flow",
+  "HLEND": "flow",
+  "ADS": "flow",
+  "FPCF": "never",
+  "PCAP": "never",
+  "OSCF": "never"
+ },
+ "baseline": {
+  "ADS": {
+   "latest_final_filing": "2026-08-06",
+   "latest_scheduled_expiry": "2026-06-15",
+   "T_latest": 101541297.0,
+   "A_latest": 30224152.0,
+   "U_latest": 71317145.0,
+   "prorated_latest": true,
+   "omega_latest": 3.36,
+   "U_prev": 36621250.0,
+   "ceiling_share_latest": 0.3606537545014813,
+   "gated_2026": true,
+   "StockShare": 0.3606537545014813,
+   "NewFloor_latest": 64920047.0,
+   "mean_T_2025": 14550589.0,
+   "group_recomputed": "flow",
+   "group_frozen": "flow",
+   "next_offer_open": [
+    [
+     "2026-08-14",
+     "2026-09-14"
+    ]
+   ]
+  },
+  "ASIF": {
+   "latest_final_filing": "2026-09-25",
+   "latest_scheduled_expiry": "2026-09-18",
+   "T_latest": 50400325.0,
+   "A_latest": 19264139.0,
+   "U_latest": 31136186.0,
+   "prorated_latest": true,
+   "omega_latest": 2.616,
+   "U_prev": 37125054.0,
+   "ceiling_share_latest": 0.736603464362581,
+   "gated_2026": true,
+   "StockShare": 0.736603464362581,
+   "NewFloor_latest": 13275271.0,
+   "mean_T_2025": 7740350.958000001,
+   "group_recomputed": "stock",
+   "group_frozen": "stock",
+   "next_offer_open": []
+  },
+  "BCRED": {
+   "latest_final_filing": "2026-08-04",
+   "latest_scheduled_expiry": "2026-05-29",
+   "T_latest": 191782834.0,
+   "A_latest": 93100272.0,
+   "U_latest": 98682562.0,
+   "prorated_latest": true,
+   "omega_latest": 2.06,
+   "U_prev": 0.0,
+   "ceiling_share_latest": 0.0,
+   "gated_2026": true,
+   "StockShare": 0.0,
+   "NewFloor_latest": 191782834.0,
+   "mean_T_2025": 45856840.5,
+   "group_recomputed": "flow",
+   "group_frozen": "flow",
+   "next_offer_open": [
+    [
+     "2026-08-04",
+     "2026-08-31"
+    ]
+   ]
+  },
+  "FPCF": {
+   "latest_final_filing": "2026-07-29",
+   "latest_scheduled_expiry": "2026-05-29",
+   "T_latest": 1552234.0,
+   "A_latest": 1552234.0,
+   "U_latest": 0.0,
+   "prorated_latest": false,
+   "omega_latest": 1.0,
+   "U_prev": 0.0,
+   "ceiling_share_latest": 0.0,
+   "gated_2026": false,
+   "StockShare": 0.0,
+   "NewFloor_latest": 1552234.0,
+   "mean_T_2025": 290205.0,
+   "group_recomputed": "never",
+   "group_frozen": "never",
+   "next_offer_open": [
+    [
+     "2026-08-03",
+     "2026-08-31"
+    ]
+   ]
+  },
+  "GCRED": {
+   "latest_final_filing": "2026-08-11",
+   "latest_scheduled_expiry": "2026-07-29",
+   "T_latest": 9042171.0,
+   "A_latest": 9042171.0,
+   "U_latest": 0.0,
+   "prorated_latest": false,
+   "omega_latest": 1.0,
+   "U_prev": 6257779.0,
+   "ceiling_share_latest": 0.6920659872501859,
+   "gated_2026": true,
+   "StockShare": 0.6920659872501859,
+   "NewFloor_latest": 2784392.0,
+   "mean_T_2025": 1141125.5,
+   "group_recomputed": "stock",
+   "group_frozen": "stock",
+   "next_offer_open": [
+    [
+     "2026-09-29",
+     "2026-10-28"
+    ]
+   ]
+  },
+  "HLEND": {
+   "latest_final_filing": "2026-08-04",
+   "latest_scheduled_expiry": "2026-06-08",
+   "T_latest": 66718586.0,
+   "A_latest": 25076907.0,
+   "U_latest": 41641679.0,
+   "prorated_latest": true,
+   "omega_latest": 2.661,
+   "U_prev": 20958490.0,
+   "ceiling_share_latest": 0.3141327065894352,
+   "gated_2026": true,
+   "StockShare": 0.3141327065894352,
+   "NewFloor_latest": 45760096.0,
+   "mean_T_2025": 10393184.75,
+   "group_recomputed": "flow",
+   "group_frozen": "flow",
+   "next_offer_open": [
+    [
+     "2026-08-10",
+     "2026-09-04"
+    ]
+   ]
+  },
+  "OCIC": {
+   "latest_final_filing": "2026-07-24",
+   "latest_scheduled_expiry": "2026-06-30",
+   "T_latest": 395428504.0,
+   "A_latest": 105249082.0,
+   "U_latest": 290179422.0,
+   "prorated_latest": true,
+   "omega_latest": 3.757,
+   "U_prev": 357968629.0,
+   "ceiling_share_latest": 0.9052676409993954,
+   "gated_2026": true,
+   "StockShare": 0.9052676409993954,
+   "NewFloor_latest": 37459875.0,
+   "mean_T_2025": 53165242.75,
+   "group_recomputed": "stock",
+   "group_frozen": "stock",
+   "next_offer_open": [
+    [
+     "2026-08-26",
+     "2026-09-30"
+    ]
+   ]
+  },
+  "OSCF": {
+   "latest_final_filing": "2026-08-14",
+   "latest_scheduled_expiry": "2026-06-12",
+   "T_latest": 8857121.85,
+   "A_latest": 8857121.85,
+   "U_latest": 0.0,
+   "prorated_latest": false,
+   "omega_latest": 1.0,
+   "U_prev": 0.0,
+   "ceiling_share_latest": 0.0,
+   "gated_2026": false,
+   "StockShare": 0.0,
+   "NewFloor_latest": 8857121.85,
+   "mean_T_2025": 4866953.13,
+   "group_recomputed": "never",
+   "group_frozen": "never",
+   "next_offer_open": [
+    [
+     "2026-08-14",
+     "2026-09-11"
+    ]
+   ]
+  },
+  "OTIC": {
+   "latest_final_filing": "2026-07-24",
+   "latest_scheduled_expiry": "2026-06-30",
+   "T_latest": 109888749.0,
+   "A_latest": 14438906.0,
+   "U_latest": 95449843.0,
+   "prorated_latest": true,
+   "omega_latest": 7.611,
+   "U_prev": 102687254.0,
+   "ceiling_share_latest": 0.9344655839152378,
+   "gated_2026": true,
+   "StockShare": 0.9344655839152378,
+   "NewFloor_latest": 7201495.0,
+   "mean_T_2025": 20774279.0,
+   "group_recomputed": "stock",
+   "group_frozen": "stock",
+   "next_offer_open": [
+    [
+     "2026-08-26",
+     "2026-09-30"
+    ]
+   ]
+  },
+  "PCAP": {
+   "latest_final_filing": "2026-07-31",
+   "latest_scheduled_expiry": "2026-06-29",
+   "T_latest": 1400421.28,
+   "A_latest": 1400421.28,
+   "U_latest": 0.0,
+   "prorated_latest": false,
+   "omega_latest": 1.0,
+   "U_prev": 0.0,
+   "ceiling_share_latest": 0.0,
+   "gated_2026": false,
+   "StockShare": 0.0,
+   "NewFloor_latest": 1400421.28,
+   "mean_T_2025": 399436.9975,
+   "group_recomputed": "never",
+   "group_frozen": "never",
+   "next_offer_open": [
+    [
+     "2026-08-28",
+     "2026-09-28"
+    ]
+   ]
+  }
+ },
+ "next_results": {
+  "OCIC": {
+   "date": "2026-10-26",
+   "accession": "0001628280-26-067327",
+   "T_next": 341389461.0,
+   "A_next": 101609211.0,
+   "prorated_lang": true,
+   "by_deadline": true
+  },
+  "OTIC": {
+   "date": "2026-10-26",
+   "accession": "0001628280-26-067330",
+   "T_next": 108556457.0,
+   "A_next": 13926862.0,
+   "prorated_lang": true,
+   "by_deadline": true
+  },
+  "FPCF": {
+   "date": "2026-10-28",
+   "accession": "0001193125-26-436362",
+   "T_next": 1367793.0,
+   "A_next": 1367793.0,
+   "prorated_lang": false,
+   "by_deadline": true
+  },
+  "BCRED": {
+   "date": "2026-11-02",
+   "accession": "0001213900-26-114678",
+   "T_next": 181287647.0,
+   "A_next": 90421325.0,
+   "prorated_lang": true,
+   "by_deadline": true
+  },
+  "HLEND": {
+   "date": "2026-11-02",
+   "accession": "0001628280-26-068951",
+   "T_next": 56440057.0,
+   "A_next": 24668750.0,
+   "prorated_lang": true,
+   "by_deadline": true
+  },
+  "PCAP": {
+   "date": "2026-11-04",
+   "accession": "0001911066-26-000112",
+   "T_next": 959225.57,
+   "A_next": 959225.57,
+   "prorated_lang": false,
+   "by_deadline": true
+  },
+  "ADS": {
+   "date": "2026-11-05",
+   "accession": "0001193125-26-449932",
+   "T_next": 86655453.0,
+   "A_next": 29368950.0,
+   "prorated_lang": true,
+   "by_deadline": true
+  },
+  "GCRED": {
+   "date": "2026-11-10",
+   "accession": "0001930087-26-000124",
+   "T_next": 8925294.0,
+   "A_next": 8925294.0,
+   "prorated_lang": false,
+   "by_deadline": true
+  },
+  "OSCF": {
+   "date": "2026-11-13",
+   "accession": "0001193125-26-461006",
+   "T_next": 7217515.0,
+   "A_next": 7217515.0,
+   "prorated_lang": false,
+   "by_deadline": true
+  },
+  "ASIF": {
+   "date": "2026-11-17",
+   "accession": "0001104659-26-129092",
+   "T_next": 50412264.0,
+   "A_next": 19268702.0,
+   "prorated_lang": true,
+   "by_deadline": true
+  }
+ },
+ "other_new_filings": [],
+ "late_filers_addendum": {},
+ "conditioning_flags": {},
+ "tests": {
+  "funds": {
+   "OCIC": {
+    "group": "stock",
+    "T_latest": 395428504.0,
+    "T_next": 341389461.0,
+    "A_next": 101609211.0,
+    "g": -0.1469460572254242,
+    "StockShare": 0.9052676409993954,
+    "ln_omega_latest": 1.3236207665918318,
+    "NewFloor_next": 51210039.0,
+    "NewFloor_latest": 37459875.0,
+    "mean_T_2025": 53165242.75,
+    "floor_over_mean2025": 0.9632240228979299,
+    "P1a_g_negative": true,
+    "P2_floor_le_2x_mean2025": true
+   },
+   "OTIC": {
+    "group": "stock",
+    "T_latest": 109888749.0,
+    "T_next": 108556457.0,
+    "A_next": 13926862.0,
+    "g": -0.012198102618754092,
+    "StockShare": 0.9344655839152378,
+    "ln_omega_latest": 2.0295945692852544,
+    "NewFloor_next": 13106614.0,
+    "NewFloor_latest": 7201495.0,
+    "mean_T_2025": 20774279.0,
+    "floor_over_mean2025": 0.6309058427491033,
+    "P1a_g_negative": true,
+    "P2_floor_le_2x_mean2025": true
+   },
+   "FPCF": {
+    "group": "never",
+    "T_latest": 1552234.0,
+    "T_next": 1367793.0,
+    "A_next": 1367793.0,
+    "g": -0.12649669163027077,
+    "StockShare": 0.0,
+    "ln_omega_latest": 0.0,
+    "NewFloor_next": 1367793.0,
+    "NewFloor_latest": 1552234.0,
+    "mean_T_2025": 290205.0,
+    "floor_over_mean2025": 4.713195844316949
+   },
+   "BCRED": {
+    "group": "flow",
+    "T_latest": 191782834.0,
+    "T_next": 181287647.0,
+    "A_next": 90421325.0,
+    "g": -0.0562786792126424,
+    "StockShare": 0.0,
+    "ln_omega_latest": 0.7227059828014898,
+    "NewFloor_next": 82605085.0,
+    "NewFloor_latest": 191782834.0,
+    "mean_T_2025": 45856840.5,
+    "floor_over_mean2025": 1.801368871019363,
+    "P2_floor_direction_vs_latest": "fell"
+   },
+   "HLEND": {
+    "group": "flow",
+    "T_latest": 66718586.0,
+    "T_next": 56440057.0,
+    "A_next": 24668750.0,
+    "g": -0.16730442787420685,
+    "StockShare": 0.3141327065894352,
+    "ln_omega_latest": 0.9787019919955522,
+    "NewFloor_next": 14798378.0,
+    "NewFloor_latest": 45760096.0,
+    "mean_T_2025": 10393184.75,
+    "floor_over_mean2025": 1.4238540308830745,
+    "P2_floor_direction_vs_latest": "fell"
+   },
+   "PCAP": {
+    "group": "never",
+    "T_latest": 1400421.28,
+    "T_next": 959225.57,
+    "A_next": 959225.57,
+    "g": -0.37840212363408554,
+    "StockShare": 0.0,
+    "ln_omega_latest": 0.0,
+    "NewFloor_next": 959225.57,
+    "NewFloor_latest": 1400421.28,
+    "mean_T_2025": 399436.9975,
+    "floor_over_mean2025": 2.401443972400178
+   },
+   "ADS": {
+    "group": "flow",
+    "T_latest": 101541297.0,
+    "T_next": 86655453.0,
+    "A_next": 29368950.0,
+    "g": -0.15852563721451673,
+    "StockShare": 0.3606537545014813,
+    "ln_omega_latest": 1.2119409739751128,
+    "NewFloor_next": 15338308.0,
+    "NewFloor_latest": 64920047.0,
+    "mean_T_2025": 14550589.0,
+    "floor_over_mean2025": 1.0541365713786568,
+    "P2_floor_direction_vs_latest": "fell"
+   },
+   "GCRED": {
+    "group": "stock",
+    "T_latest": 9042171.0,
+    "T_next": 8925294.0,
+    "A_next": 8925294.0,
+    "g": -0.013010032139153083,
+    "StockShare": 0.6920659872501859,
+    "ln_omega_latest": 0.0,
+    "NewFloor_next": 8925294.0,
+    "NewFloor_latest": 2784392.0,
+    "mean_T_2025": 1141125.5,
+    "floor_over_mean2025": 7.821483263672576,
+    "P1a_g_negative": true,
+    "P2_floor_le_2x_mean2025": false
+   },
+   "OSCF": {
+    "group": "never",
+    "T_latest": 8857121.85,
+    "T_next": 7217515.0,
+    "A_next": 7217515.0,
+    "g": -0.20471115337802637,
+    "StockShare": 0.0,
+    "ln_omega_latest": 0.0,
+    "NewFloor_next": 7217515.0,
+    "NewFloor_latest": 8857121.85,
+    "mean_T_2025": 4866953.13,
+    "floor_over_mean2025": 1.482963736698241
+   },
+   "ASIF": {
+    "group": "stock",
+    "T_latest": 50400325.0,
+    "T_next": 50412264.0,
+    "A_next": 19268702.0,
+    "g": 0.00023685534067041658,
+    "StockShare": 0.736603464362581,
+    "ln_omega_latest": 0.9616464335949523,
+    "NewFloor_next": 19276078.0,
+    "NewFloor_latest": 13275271.0,
+    "mean_T_2025": 7740350.958000001,
+    "floor_over_mean2025": 2.490336433657095,
+    "P1a_g_negative": false,
+    "P2_floor_le_2x_mean2025": false
+   }
+  },
+  "P1b": {
+   "observed_diff": 0.08439024727312341,
+   "p_one_sided": 0.9714285714285714,
+   "assignments": 35,
+   "attainable_min_p": 0.02857142857142857
+  },
+  "P3": {
+   "n": 10,
+   "b_StockShare": 0.1644541091829392,
+   "se_HC1_b": 0.12526382859192547,
+   "p_HC1_b_two_sided": 0.18922948411028606,
+   "c_ln_omega": 0.004127352455519706,
+   "se_HC1_c": 0.054649580994332446,
+   "p_HC1_c_two_sided": 0.9397978392148316,
+   "a": -0.194194307981023,
+   "r2": 0.3337628301174025,
+   "perm_p_b_one_sided": 0.94994708994709,
+   "perm_draws": 3628800,
+   "perm_exact": true,
+   "funds": [
+    "ADS",
+    "ASIF",
+    "BCRED",
+    "FPCF",
+    "GCRED",
+    "HLEND",
+    "OCIC",
+    "OSCF",
+    "OTIC",
+    "PCAP"
+   ],
+   "status": "final (deadline passed)"
+  }
+ },
+ "tests_without_flagged": null,
+ "reported": [
+  "ADS",
+  "ASIF",
+  "BCRED",
+  "FPCF",
+  "GCRED",
+  "HLEND",
+  "OCIC",
+  "OSCF",
+  "OTIC",
+  "PCAP"
+ ],
+ "pending": []
+}

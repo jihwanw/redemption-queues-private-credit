@@ -35,7 +35,646 @@
     {
       "at": "2026-10-24T19:56:14.644401",
       "found_new": false
+    },
+    {
+      "at": "2026-10-24T20:02:48.374004",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-25T09:30:12.365171",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-25T18:30:12.114521",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-26T09:30:12.210780",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-26T18:52:47.083812",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-27T09:30:17.599726",
+      "found_new": true
+    },
+    {
+      "at": "2026-10-27T18:30:11.678961",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-28T09:30:18.956347",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-28T19:17:46.544214",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-29T10:00:28.513729",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-29T19:58:43.220110",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-30T09:33:36.426980",
+      "found_new": true
+    },
+    {
+      "at": "2026-10-30T19:08:56.893253",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-31T09:47:56.293556",
+      "found_new": false
+    },
+    {
+      "at": "2026-10-31T18:30:11.940373",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-01T09:30:12.835016",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-01T18:30:15.184850",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-02T09:30:11.840986",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-02T18:34:42.011076",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-03T09:30:18.586741",
+      "found_new": true
+    },
+    {
+      "at": "2026-11-03T18:42:46.370272",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-04T09:39:36.730321",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-04T18:30:24.841740",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-05T09:30:32.091709",
+      "found_new": true
+    },
+    {
+      "at": "2026-11-05T18:30:11.667476",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-06T09:46:49.459063",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-06T18:59:51.039613",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-07T09:30:11.716226",
+      "found_new": true
+    },
+    {
+      "at": "2026-11-07T18:30:12.067854",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-08T09:30:12.097097",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-08T18:46:07.086549",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-09T09:40:19.662544",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-09T18:39:09.593857",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-10T09:30:11.383411",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-10T18:51:59.228366",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-11T09:30:14.526985",
+      "found_new": true
+    },
+    {
+      "at": "2026-11-11T18:30:25.827718",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-12T09:57:13.988773",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-12T18:30:18.528429",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-13T09:30:11.601871",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-13T18:45:33.880931",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-14T09:30:14.218784",
+      "found_new": true
+    },
+    {
+      "at": "2026-11-14T18:30:11.382665",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-15T09:30:12.701578",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-15T18:50:12.822950",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-16T09:53:12.034536",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-16T18:30:25.589400",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-17T09:30:14.287433",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-17T18:30:26.361892",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-18T09:57:21.789877",
+      "found_new": true
+    },
+    {
+      "at": "2026-11-18T18:30:25.490215",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-19T09:30:25.423175",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-19T19:15:55.049351",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-20T09:40:26.592714",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-20T18:31:52.701447",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-21T09:30:28.544669",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-21T21:20:45.132828",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-22T09:30:12.620999",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-22T18:30:54.758570",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-23T09:54:18.556719",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-23T19:03:17.909971",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-24T09:50:44.551520",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-24T18:45:07.455351",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-25T09:32:17.792088",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-25T18:34:31.033882",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-26T09:42:02.516763",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-26T19:54:30.431397",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-27T10:10:08.525547",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-27T15:55:33.087624",
+      "reparse_missing": 5
+    },
+    {
+      "at": "2026-11-27T15:55:59.148256",
+      "reparse_missing": 1
+    },
+    {
+      "at": "2026-11-27T18:46:26.296716",
+      "found_new": false
+    },
+    {
+      "at": "2026-11-27T21:42:05.193117",
+      "reparse_missing": 10,
+      "all": true
+    },
+    {
+      "at": "2026-11-27T21:42:44.418636",
+      "reparse_missing": 10,
+      "all": true
+    },
+    {
+      "at": "2026-11-28T09:30:12.367589",
+      "found_new": false
     }
   ],
-  "new_filings": []
+  "new_filings": [
+    {
+      "fund": "OCIC",
+      "date": "2026-10-26",
+      "accession": "0001628280-26-067327",
+      "tendered": 341389461.0,
+      "accepted": 101609211.0,
+      "oversub_ratio": 3.36,
+      "prorated_lang": true,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "elated Letter of Transmittal (together, the \u201c Offer \u201d). The Offer expired at 7:00 P.M., Eastern Time, on September 30, 2026 and approximately 3"
+        ],
+        [
+          "tendered",
+          "The Offer expired at 7:00 P.M., Eastern Time, on September 30, 2026 and approximately 341,389,461 Shares were validly tendered and not withdrawn pursuant to the Offer as of such date, which represents 16.8% of the aggregate number of the Company\u2019s Shares outstanding as of June 30, 2026."
+        ],
+        [
+          "accepted",
+          "The Company accepted for purchase 101,609,211 Shares on a pro rata basis based on the number of tendered Shares, representing 29.8% of the Shares of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ]
+      ],
+      "parsed_at": "2026-10-27T09:30:10.241296",
+      "original_parse": {
+        "tendered": 341389461.0,
+        "accepted": 101609211.0,
+        "parsed_at": "2026-10-27T09:30:10.241296"
+      },
+      "full_accept_lang": false,
+      "reparsed_at": "2026-11-27T21:42:24.964507",
+      "stated_expiry": "2026-09-30",
+      "corrects_earlier_amendment": false
+    },
+    {
+      "fund": "OTIC",
+      "date": "2026-10-26",
+      "accession": "0001628280-26-067330",
+      "tendered": 108556457.0,
+      "accepted": 13926862.0,
+      "oversub_ratio": 7.795,
+      "prorated_lang": true,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "elated Letter of Transmittal (together, the \u201c Offer \u201d). The Offer expired at 7:00 P.M., Eastern Time, on September 30, 2026 and approximately 1"
+        ],
+        [
+          "tendered",
+          "The Offer expired at 7:00 P.M., Eastern Time, on September 30, 2026 and approximately 108,556,457 Shares were validly tendered and not withdrawn pursuant to the Offer as of such date, which represents 39% of the aggregate number of the Company\u2019s Shares outstanding as of June 30, 2026."
+        ],
+        [
+          "accepted",
+          "The Company accepted for purchase 13,926,862 Shares on a pro rata basis based on the number of tendered Shares, representing 12.8% of the Shares of the Company that were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ]
+      ],
+      "parsed_at": "2026-10-27T09:30:17.250603",
+      "original_parse": {
+        "tendered": 108556457.0,
+        "accepted": 13926862.0,
+        "parsed_at": "2026-10-27T09:30:17.250603"
+      },
+      "full_accept_lang": false,
+      "stated_expiry": "2026-09-30",
+      "corrects_earlier_amendment": false,
+      "reparsed_at": "2026-11-27T21:42:26.860360"
+    },
+    {
+      "fund": "FPCF",
+      "date": "2026-10-28",
+      "accession": "0001193125-26-436362",
+      "tendered": 1367793.0,
+      "accepted": 1367793.0,
+      "oversub_ratio": 1.0,
+      "prorated_lang": false,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "formation is furnished pursuant to Rule 13e-4(c)(4): 1. The Offer expired at 4:00 p.m., Eastern Time, on August 31, 2026. 2. 1,367,793 Share"
+        ],
+        [
+          "tendered",
+          "1,367,793 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted_full",
+          "The Fund accepted for purchase 100% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer as permitted by Rule 13e-4(f)(1)."
+        ]
+      ],
+      "parsed_at": "2026-10-30T09:33:29.510420",
+      "original_parse": {
+        "tendered": 1367793.0,
+        "accepted": 1367793.0,
+        "parsed_at": "2026-10-30T09:33:29.510420"
+      },
+      "full_accept_lang": true,
+      "reparsed_at": "2026-11-27T21:42:29.101354",
+      "stated_expiry": "2026-08-31",
+      "corrects_earlier_amendment": false
+    },
+    {
+      "fund": "BCRED",
+      "date": "2026-11-02",
+      "accession": "0001213900-26-114678",
+      "tendered": 181287647.0,
+      "accepted": 90421325.0,
+      "oversub_ratio": 2.005,
+      "prorated_lang": true,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "rmation is furnished pursuant to Rule 13e -4 (c)(4): 1. The Offer expired at 11:59 p.m., Eastern Time, on August 31, 2026. 2. 181,287,647 Sha"
+        ],
+        [
+          "tendered",
+          "181,287,647 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted",
+          "The Fund accepted for purchase 90,421,325 Shares on a pro rata basis and in accordance with the terms of the Offer, representing 5% of the Shares of the Fund outstanding as of June 30, 2026."
+        ]
+      ],
+      "parsed_at": "2026-11-03T09:30:08.839945",
+      "original_parse": {
+        "tendered": 181287647.0,
+        "accepted": 90421325.0,
+        "parsed_at": "2026-11-03T09:30:08.839945"
+      },
+      "full_accept_lang": false,
+      "stated_expiry": "2026-08-31",
+      "corrects_earlier_amendment": false,
+      "reparsed_at": "2026-11-27T21:42:30.931048"
+    },
+    {
+      "fund": "HLEND",
+      "date": "2026-11-02",
+      "accession": "0001628280-26-068951",
+      "tendered": 56440057.0,
+      "accepted": 24668750.0,
+      "oversub_ratio": 2.288,
+      "prorated_lang": true,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "formation is furnished pursuant to Rule 13e-4(c)(4): 1. The Offer expired at 11:59 p.m., Eastern Time, on September 4, 2026. 2. 56,440,057 Shar"
+        ],
+        [
+          "tendered",
+          "56,440,057 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted",
+          "The Fund accepted for purchase 24,668,750 Shares on a pro rata basis based on the number of tendered Shares, representing 5% of the Shares of the Fund outstanding as of June 30, 2026."
+        ]
+      ],
+      "parsed_at": "2026-11-03T09:30:14.638446",
+      "original_parse": {
+        "tendered": 56440057.0,
+        "accepted": 24668750.0,
+        "parsed_at": "2026-11-03T09:30:14.638446"
+      },
+      "full_accept_lang": false,
+      "stated_expiry": "2026-09-04",
+      "corrects_earlier_amendment": false,
+      "reparsed_at": "2026-11-27T21:42:33.591021"
+    },
+    {
+      "fund": "PCAP",
+      "date": "2026-11-04",
+      "accession": "0001911066-26-000112",
+      "tendered": 959225.57,
+      "accepted": 959225.57,
+      "oversub_ratio": 1.0,
+      "prorated_lang": false,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "der the Securities Exchange Act of 1934, as amended: 1. The Offer expired at 11:59 p.m., Eastern Time, on September 28, 2026. 2. 836,944.98 Clas"
+        ],
+        [
+          "tendered",
+          "836,944.98 Class I Shares, 16,226.14 Class D Shares, and 106,054.45 Class S Shares were validly tendered prior to the expiration of the Offer."
+        ],
+        [
+          "accepted_full",
+          "The Fund accepted for purchase 100% of the Class I Shares, Class D Shares, and Class S Shares that were validly tendered and not withdrawn prior to the expiration of the Offer as permitted by Rule 13e-4(f)(1) of the Securities Exchange Act of 1934, as amended."
+        ]
+      ],
+      "parsed_at": "2026-11-05T09:30:29.933952",
+      "original_parse": {
+        "tendered": 959225.57,
+        "accepted": 959225.57,
+        "parsed_at": "2026-11-05T09:30:29.933952"
+      },
+      "full_accept_lang": true,
+      "reparsed_at": "2026-11-27T21:42:36.855321",
+      "stated_expiry": "2026-09-28",
+      "corrects_earlier_amendment": false
+    },
+    {
+      "fund": "ADS",
+      "date": "2026-11-05",
+      "accession": "0001193125-26-449932",
+      "tendered": 86655453.0,
+      "accepted": 29368950.0,
+      "oversub_ratio": 2.951,
+      "prorated_lang": true,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "formation is furnished pursuant to Rule 13e-4(c)(4): 1. The Offer expired at 11:59 p.m., Eastern Time, on September 14, 2026. 2. 86,655,453 Shar"
+        ],
+        [
+          "tendered",
+          "86,655,453 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted",
+          "The Fund accepted for purchase 29,368,950 Shares of the Fund on a pro rata basis based on the number of tendered Shares, representing 5% of the Shares of the Fund outstanding as of June 30, 2026."
+        ]
+      ],
+      "parsed_at": "2026-11-07T09:30:06.447319",
+      "original_parse": {
+        "tendered": 86655453.0,
+        "accepted": 29368950.0,
+        "parsed_at": "2026-11-07T09:30:06.447319"
+      },
+      "full_accept_lang": false,
+      "stated_expiry": "2026-09-14",
+      "corrects_earlier_amendment": false,
+      "reparsed_at": "2026-11-27T21:42:38.793641"
+    },
+    {
+      "fund": "GCRED",
+      "date": "2026-11-10",
+      "accession": "0001930087-26-000124",
+      "tendered": 8925294.0,
+      "accepted": 8925294.0,
+      "oversub_ratio": 1.0,
+      "prorated_lang": false,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "formation is furnished pursuant to Rule 13e-4(c)(4): 1. The Offer expired at 11:59 p.m., Eastern Time, on October 28, 2026 (the \u201cOffer Expirat"
+        ],
+        [
+          "tendered",
+          "8,925,294 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted_full",
+          "The Fund accepted for purchase 100% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer as permitted by Rule 13e-4(f)(1) of the Securities Exchange Act of 1934, as amended."
+        ]
+      ],
+      "parsed_at": "2026-11-11T09:30:12.978962",
+      "original_parse": {
+        "tendered": 8925294.0,
+        "accepted": 8925294.0,
+        "parsed_at": "2026-11-11T09:30:12.978962"
+      },
+      "full_accept_lang": true,
+      "reparsed_at": "2026-11-27T21:42:40.519662",
+      "stated_expiry": "2026-10-28",
+      "corrects_earlier_amendment": false
+    },
+    {
+      "fund": "OSCF",
+      "date": "2026-11-13",
+      "accession": "0001193125-26-461006",
+      "tendered": 7217515.0,
+      "accepted": 7217515.0,
+      "oversub_ratio": 1.0,
+      "prorated_lang": false,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "nformation is provided pursuant to Rule 13e-4(c)(4): 1. The Offer expired at 11:59 p.m., Eastern Time, on September 11, 2026. 2. 1,939,978 Class"
+        ],
+        [
+          "tendered",
+          "1,939,978 Class S Shares, 7,321 Class D Shares and 5,270,216 Class I Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted_full",
+          "The Fund accepted for purchase 100% of the Shares of the Fund that were validly tendered and not withdrawn prior to the expiration of the Offer as permitted by Rule 13e-4(f)(1) of the Securities Exchange Act of 1934, as amended."
+        ]
+      ],
+      "parsed_at": "2026-11-14T09:30:11.330215",
+      "original_parse": {
+        "tendered": 7217515.0,
+        "accepted": 7217515.0,
+        "parsed_at": "2026-11-14T09:30:11.330215"
+      },
+      "full_accept_lang": true,
+      "reparsed_at": "2026-11-27T21:42:42.443667",
+      "stated_expiry": "2026-09-11",
+      "corrects_earlier_amendment": false
+    },
+    {
+      "fund": "ASIF",
+      "date": "2026-11-17",
+      "accession": "0001104659-26-129092",
+      "tendered": 50412264.0,
+      "accepted": 19268702.0,
+      "oversub_ratio": 2.616,
+      "prorated_lang": true,
+      "pct_requested": null,
+      "evidence": [
+        [
+          "expiry",
+          "formation is furnished pursuant to Rule 13e-4(c)(4): 1. The Offer expired at 4:00 p.m., Eastern Time, on September 18, 2026. \u200b 2. 50,412,264 Sh"
+        ],
+        [
+          "tendered",
+          "50,412,264 Shares of the Fund were validly tendered and not withdrawn prior to the expiration of the Offer."
+        ],
+        [
+          "accepted",
+          "The Fund accepted for purchase 19,268,702 Shares on a pro rata basis based on the number of tendered Shares subject to \u201codd lot\u201d priority for holders of fewer than 100 Shares as described in the Offer to Purchase, representing 38.2% of the Shares of the Fund that were validly tendered and not withdr"
+        ]
+      ],
+      "parsed_at": "2026-11-18T09:52:46.995417",
+      "original_parse": {
+        "tendered": 50412264.0,
+        "accepted": 19268702.0,
+        "parsed_at": "2026-11-18T09:52:46.995417"
+      },
+      "full_accept_lang": false,
+      "stated_expiry": "2026-09-18",
+      "corrects_earlier_amendment": true,
+      "reparsed_at": "2026-11-27T21:42:44.418561"
+    }
+  ]
 }

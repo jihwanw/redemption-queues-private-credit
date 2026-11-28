@@ -1,0 +1,24 @@
+\documentclass[12pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{booktabs,array}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{document}\footnotesize
+\begin{tabular}{lccccc}\toprule
+Regressor: coefficient (cluster s.e.) & (A) & (B) & (C) & (D) & (E) \\ \midrule
+Twin discount to NAV (pp) & \begin{tabular}[t]{@{}c@{}}-0.085\\(0.022)\end{tabular} & \begin{tabular}[t]{@{}c@{}}0.031\\(0.065)\end{tabular} & \begin{tabular}[t]{@{}c@{}}0.031\\(0.065)\end{tabular} &  &  \\ \addlinespace[2pt]
+Window open on 24 March 2026 & \begin{tabular}[t]{@{}c@{}}1.385\\(0.418)\end{tabular} &  &  &  &  \\ \addlinespace[2pt]
+Window opened after 24 March 2026 & \begin{tabular}[t]{@{}c@{}}1.978\\(0.711)\end{tabular} &  &  &  &  \\ \addlinespace[2pt]
+Low headroom $\times$ open on 24 March &  & \begin{tabular}[t]{@{}c@{}}0.375\\(0.365)\end{tabular} &  & \begin{tabular}[t]{@{}c@{}}0.168\\(0.333)\end{tabular} &  \\ \addlinespace[2pt]
+Low headroom $\times$ opened after 24 March &  & \begin{tabular}[t]{@{}c@{}}0.667\\(0.708)\end{tabular} &  & \begin{tabular}[t]{@{}c@{}}0.227\\(0.486)\end{tabular} &  \\ \addlinespace[2pt]
+Low headroom $\times$ 2026 cycle &  &  & \begin{tabular}[t]{@{}c@{}}1.057\\(0.640)\end{tabular} &  & \begin{tabular}[t]{@{}c@{}}0.276\\(0.500)\end{tabular} \\ \addlinespace[2pt]
+\midrule
+Twin discount, $t$ (cluster) & -3.81 & 0.47 & 0.47 &  &  \\
+Headroom interaction, $t$ (cluster) &  & 0.94 & 1.65 & 0.47 & 0.55 \\
+Headroom interaction, wild-bootstrap $p$ &  & 0.344 & 0.219 & 0.631 & 0.641 \\
+Quarter effects & no & yes & yes & yes & yes \\
+Funds & 6 & 6 & 6 & 10 & 10 \\
+Offers ($N$) & 66 & 66 & 66 & 109 & 109 \\
+$R^2$ & 0.66 & 0.86 & 0.86 & 0.89 & 0.89 \\
+\bottomrule\end{tabular}
+\end{document}
